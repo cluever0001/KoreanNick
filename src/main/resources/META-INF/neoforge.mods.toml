@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="korean_nickname"
+version="${file.jarVersion}"
+displayName="Korean Nickname"
+description='''서버에서 플레이어의 한글 별명을 관리하는 모드입니다.'''
